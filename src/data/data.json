@@ -1,0 +1,160 @@
+{
+  "rooms": [
+    {
+      "id": 1,
+      "room_number": "101",
+      "room_type": "suite",
+      "price_per_night": 800000,
+      "facilities": [
+        "WiFi",
+        "TV",
+        "Mini Bar",
+        "Air Conditioning"
+      ],
+      "status": "Available"
+    },
+    {
+      "id": 2,
+      "room_number": "102",
+      "room_type": "suite",
+      "price_per_night": 800000,
+      "facilities": [
+        "WiFi",
+        "TV",
+        "Mini Bar",
+        "Air Conditioning"
+      ],
+      "status": "Booked"
+    },
+    {
+      "id": 3,
+      "room_number": "103",
+      "room_type": "suite",
+      "price_per_night": 800000,
+      "facilities": [
+        "WiFi",
+        "TV",
+        "Mini Bar",
+        "Air Conditioning"
+      ],
+      "status": "Under Maintenance"
+    },
+    {
+      "id": 4,
+      "room_number": "104",
+      "room_type": "deluxe",
+      "price_per_night": 500000,
+      "facilities": [
+        "WiFi",
+        "TV",
+        "Mini Bar"
+      ],
+      "status": "Available"
+    },
+    {
+      "id": 5,
+      "room_number": "105",
+      "room_type": "deluxe",
+      "price_per_night": 500000,
+      "facilities": [
+        "WiFi",
+        "TV",
+        "Mini Bar"
+      ],
+      "status": "Booked"
+    },
+    {
+      "id": 6,
+      "room_number": "106",
+      "room_type": "deluxe",
+      "price_per_night": 500000,
+      "facilities": [
+        "WiFi",
+        "TV",
+        "Mini Bar"
+      ],
+      "status": "Under Maintenance"
+    },
+    {
+      "id": 7,
+      "room_number": "107",
+      "room_type": "standard",
+      "price_per_night": 300000,
+      "facilities": [
+        "WiFi",
+        "TV"
+      ],
+      "status": "Available"
+    },
+    {
+      "id": 8,
+      "room_number": "108",
+      "room_type": "standard",
+      "price_per_night": 300000,
+      "facilities": [
+        "WiFi",
+        "TV"
+      ],
+      "status": "Booked"
+    },
+    {
+      "id": 9,
+      "room_number": "109",
+      "room_type": "standard",
+      "price_per_night": 300000,
+      "facilities": [
+        "WiFi",
+        "TV"
+      ],
+      "status": "Available"
+    },
+    {
+      "id": 10,
+      "room_number": "110",
+      "room_type": "suite",
+      "price_per_night": 800000,
+      "facilities": [
+        "WiFi",
+        "TV",
+        "Mini Bar",
+        "Air Conditioning"
+      ],
+      "status": "Available"
+    },
+    {
+      "id": 11,
+      "room_number": "111",
+      "room_type": "deluxe",
+      "price_per_night": 500000,
+      "facilities": [
+        "WiFi",
+        "TV",
+        "Mini Bar"
+      ],
+      "status": "Booked"
+    },
+    {
+      "id": 12,
+      "room_number": "112",
+      "room_type": "standard",
+      "price_per_night": 300000,
+      "facilities": [
+        "WiFi",
+        "TV"
+      ],
+      "status": "Under Maintenance"
+    }
+  ],
+  "bookings": [
+    {
+      "id": 1,
+      "user_id": 1,
+      "room_id": 2,
+      "check_in": "2026-11-23",
+      "check_out": "2026-11-25",
+      "status": "confirm",
+      "guest_count": 2,
+      "total": 500000
+    }
+  ]
+}
