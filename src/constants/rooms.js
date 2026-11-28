@@ -1,7 +1,3 @@
-/**
- * Preset tipe kamar. Sebelumnya data ini ditulis ulang di 3 tempat
- * (form create, form update, dan landing page).
- */
 export const ROOM_TYPES = {
   standard: {
     label: 'Standard',

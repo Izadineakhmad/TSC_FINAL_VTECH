@@ -1,7 +1,6 @@
 import { roomImages } from '@/constants/images';
 import { formatDate, formatRupiah } from '@/lib/format';
 
-/** Kartu reservasi — dipakai di halaman Carts (user) dan Detail Booking (admin). */
 export default function ReservationCard({ reservation, className = '' }) {
   const image = roomImages[reservation.room?.room_type];
   const isConfirmed = reservation.status === 'confirm';

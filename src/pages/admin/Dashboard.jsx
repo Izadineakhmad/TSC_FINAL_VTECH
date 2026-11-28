@@ -16,6 +16,8 @@ export default function Dashboard() {
   const [bookings] = useState(() => getBookings());
   const [rooms] = useState(() => getRooms());
 
+  const mama = [{}, {}, {}]
+
   useEffect(() => {
     console.log(read("rooms"))
     console.log(read("rooms").map(rms => rms.id == 1 ? {...rms, status : "rumah"} : rms))

@@ -47,7 +47,6 @@ export default function Home() {
   return (
     <UserLayout>
       <div className="flex-grow">
-        {/* Hero */}
         <div className="relative py-20 text-center text-white">
           <img src={roomImages.suite} className="absolute inset-0 h-full w-full object-cover brightness-50" alt="" />
 

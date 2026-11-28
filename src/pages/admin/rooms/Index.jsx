@@ -13,7 +13,6 @@ function RoomsList({ rooms, onChanged }) {
   const [type, setType] = useState('');
   const [query, setQuery] = useState('');
 
-  // Filter tipe + pencarian digabung (dulu 3 useEffect yang saling menimpa)
   const visibleRooms = useMemo(() => {
     const q = query.trim().toLowerCase();
     return rooms.filter(

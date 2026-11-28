@@ -15,7 +15,7 @@ export default function BookingDetail() {
     if (!(await confirmDialog({ title }))) return;
 
     updateBookingStatus(booking.id, newStatus);
-    setBooking(getBookingById(booking.id)); // muat ulang supaya status baru langsung tampil
+    setBooking(getBookingById(booking.id)); 
     await successAlert(successTitle);
   };
 

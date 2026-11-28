@@ -6,7 +6,6 @@ const active = 'border-indigo-400 text-indigo-700 bg-indigo-50 focus:text-indigo
 const inactive =
   'border-transparent text-gray-600 hover:text-gray-800 hover:bg-gray-50 hover:border-gray-300 focus:text-gray-800 focus:bg-gray-50 focus:border-gray-300';
 
-/** Link navigasi (route) */
 export default function ResponsiveNavLink({ className = '', children, ...props }) {
   return (
     <RouterNavLink {...props} className={({ isActive }) => `${base} ${isActive ? active : inactive} ${className}`}>
@@ -15,7 +14,6 @@ export default function ResponsiveNavLink({ className = '', children, ...props }
   );
 }
 
-/** Tombol aksi (mis. Log Out) dengan gaya yang sama */
 export function ResponsiveNavButton({ className = '', children, ...props }) {
   return (
     <button type="button" {...props} className={`${base} ${inactive} ${className}`}>

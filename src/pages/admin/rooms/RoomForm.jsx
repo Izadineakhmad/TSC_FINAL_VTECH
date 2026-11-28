@@ -6,10 +6,6 @@ import { formatRupiah } from '@/lib/format';
 const EMPTY = { room_number: '', room_type: '', price_per_night: '', facilities: [], status: 'Available' };
 const fieldClass = 'border-x-0 border-t-0 border-b-gray-500 focus:ring-0 focus:border-b-black';
 
-/**
- * Form bersama untuk Create & Update kamar.
- * Harga & fasilitas mengikuti preset tipe kamar (lihat constants/rooms.js).
- */
 export default function RoomForm({ initialValues = EMPTY, onSubmit }) {
   const [data, setData] = useState(initialValues);
   const [errors, setErrors] = useState({});

@@ -1,4 +1,3 @@
-/** Daftar URL aplikasi, supaya tidak menulis string path berulang-ulang. */
 export const paths = {
   home: '/hotel',
   login: '/login',
